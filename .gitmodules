@@ -1,0 +1,3 @@
+[submodule "schemas/burnin-show-schema"]
+	path = schemas/burnin-show-schema
+	url = https://github.com/burnin-app/burnin-show-schema.git
